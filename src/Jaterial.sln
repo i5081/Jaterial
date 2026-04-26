@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.37206.5
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Jaterial", "Jaterial\Jaterial.csproj", "{5ED6E1EE-663E-4A98-B3E9-6FA994F804FD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Jaterial.Demo", "Jaterial.Demo\Jaterial.Demo.csproj", "{B394DDE6-716C-40DD-84B9-0175836CAA43}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5ED6E1EE-663E-4A98-B3E9-6FA994F804FD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5ED6E1EE-663E-4A98-B3E9-6FA994F804FD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5ED6E1EE-663E-4A98-B3E9-6FA994F804FD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5ED6E1EE-663E-4A98-B3E9-6FA994F804FD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B394DDE6-716C-40DD-84B9-0175836CAA43}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B394DDE6-716C-40DD-84B9-0175836CAA43}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B394DDE6-716C-40DD-84B9-0175836CAA43}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B394DDE6-716C-40DD-84B9-0175836CAA43}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B9251DAA-CC18-40DA-B366-CE17EE7779FF}
+	EndGlobalSection
+EndGlobal
